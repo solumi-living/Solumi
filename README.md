@@ -2,11 +2,6 @@
 
 Static website for Solumi's public homepage, changelog, Terms of Service, and Privacy Policy.
 
-## To do list
-3. In Settings > Pages, choose Deploy from a branch, branch `main`, folder `/(root)`. Save.
-4. Your site should appear at `https://YOUR-USERNAME.github.io/solumi/`.
-5. Replace EVERY placeholder (search for `[`), especially in privacy.html, and validate statements against actual code before publishing the URLs to Discord.
-
 ## Add updates
 Edit `updates.html` in GitHub, insert a new `<section class="tile">...</section>` above older entries, and commit changes.
 
